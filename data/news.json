@@ -1,0 +1,629 @@
+{
+  "lastUpdated": "2026-12-12T04:50:52.423Z",
+  "totalArticles": 68,
+  "sources": [
+    "Guardian 國際",
+    "CNBC 國際",
+    "BBC 中文"
+  ],
+  "errors": [
+    {
+      "source": "Guardian 國際",
+      "error": "HTTP 403"
+    }
+  ],
+  "articles": [
+    {
+      "title": "Senate passes funding bill, averting government shutdown with hours to spare",
+      "link": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
+      "description": "The government funding bill will extend funding at current levels through March 2027.",
+      "pubDate": "Sat, 12 Dec 2026 02:05:02 GMT",
+      "source": "CNBC 國際",
+      "category": "cnbc-world",
+      "lang": "en"
+    },
+    {
+      "title": "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
+      "link": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html",
+      "description": "A Supreme Court ruling could affect the Trump administration's maneuvers to keep appointees without Senate approval in charge of U.S. attorneys' offices.",
+      "pubDate": "Sat, 12 Dec 2026 00:45:12 GMT",
+      "source": "CNBC 國際",
+      "category": "cnbc-world",
+      "lang": "en"
+    },
+    {
+      "title": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups",
+      "link": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html",
+      "description": "Netflix wins U.S. broadcast rights to 2030, 2034 World Cup with a bid of about $3.8 billion for both.",
+      "pubDate": "Fri, 11 Dec 2026 23:39:15 GMT",
+      "source": "CNBC 國際",
+      "category": "cnbc-world",
+      "lang": "en"
+    },
+    {
+      "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+      "link": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
+      "description": "Nvidia’s delayed quarterly filing has renewed scrutiny of President Donald Trump’s role in Jensen Huang’s return as CEO.",
+      "pubDate": "Fri, 11 Dec 2026 22:29:18 GMT",
+      "source": "CNBC 國際",
+      "category": "cnbc-world",
+      "lang": "en"
+    },
+    {
+      "title": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
+      "link": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
+      "description": "The agency first cleared Foundayo for weight management in April.",
+      "pubDate": "Fri, 11 Dec 2026 21:43:24 GMT",
+      "source": "CNBC 國際",
+      "category": "cnbc-world",
+      "lang": "en"
+    },
+    {
+      "title": "Principal outage: What to know as millions of customers can’t access 401(k)s",
+      "link": "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html",
+      "description": "Principal Financial Group took systems offline after it found \"suspicious activity\" on Dec. 2. Here's what consumers need to know.",
+      "pubDate": "Fri, 11 Dec 2026 21:42:31 GMT",
+      "source": "CNBC 國際",
+      "category": "cnbc-world",
+      "lang": "en"
+    },
+    {
+      "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
+      "link": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
+      "description": "Multiple companies issued notices to their employees after experiencing disruptions from an outage with their 401(k) provider, Principal Financial Group.",
+      "pubDate": "Fri, 11 Dec 2026 21:41:41 GMT",
+      "source": "CNBC 國際",
+      "category": "cnbc-world",
+      "lang": "en"
+    },
+    {
+      "title": "Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey",
+      "link": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
+      "description": "Forty-eight percent of registered voters believe the most crucial issue for the incoming Congress should be a ban on government officials owning stocks.",
+      "pubDate": "Fri, 11 Dec 2026 20:37:45 GMT",
+      "source": "CNBC 國際",
+      "category": "cnbc-world",
+      "lang": "en"
+    },
+    {
+      "title": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
+      "link": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
+      "description": "A major military escalation in the Middle East would erase oil supply forecasts that have pushed crude prices lower.",
+      "pubDate": "Fri, 11 Dec 2026 20:23:20 GMT",
+      "source": "CNBC 國際",
+      "category": "cnbc-world",
+      "lang": "en"
+    },
+    {
+      "title": "On an otherwise quiet Friday for stocks, someone is buying 'Armageddon' calls on VIX",
+      "link": "https://www.cnbc.com/2026/12/11/on-an-otherwise-quiet-friday-for-stocks-someone-is-buying-armageddon-calls-on-vix.html",
+      "description": "A options trader placed a low probability bet that the VIX will make a record high in February",
+      "pubDate": "Fri, 11 Dec 2026 20:15:33 GMT",
+      "source": "CNBC 國際",
+      "category": "cnbc-world",
+      "lang": "en"
+    },
+    {
+      "title": "Oil falls 6% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+      "link": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+      "description": "Oil prices fell sharply on Friday as political developments in the U.S. and Israel raised hopes of a de-escalation in the Iran conflict.",
+      "pubDate": "Fri, 11 Dec 2026 19:58:33 GMT",
+      "source": "CNBC 國際",
+      "category": "cnbc-world",
+      "lang": "en"
+    },
+    {
+      "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
+      "link": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+      "description": "Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.",
+      "pubDate": "Fri, 11 Dec 2026 19:52:02 GMT",
+      "source": "CNBC 國際",
+      "category": "cnbc-world",
+      "lang": "en"
+    },
+    {
+      "title": "U.S. hemp THC restrictions take effect after shoppers rush to stock up",
+      "link": "https://www.cnbc.com/2026/12/11/federal-hemp-thc-limits-take-effect.html",
+      "description": "The restrictions threaten an industry for hemp-based THC products that grew rapidly in recent years.",
+      "pubDate": "Fri, 11 Dec 2026 19:25:30 GMT",
+      "source": "CNBC 國際",
+      "category": "cnbc-world",
+      "lang": "en"
+    },
+    {
+      "title": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
+      "link": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
+      "description": "OpenAI's latest release lands roughly a month after the launch of GPT-6.2 Astra, which disappointed users.",
+      "pubDate": "Fri, 11 Dec 2026 19:00:01 GMT",
+      "source": "CNBC 國際",
+      "category": "cnbc-world",
+      "lang": "en"
+    },
+    {
+      "title": "Trump says Putin agreed to ‘Holiday Ceasefire’ in war on Ukraine",
+      "link": "https://www.cnbc.com/2026/12/11/trump-putin-russia-ceasefire-ukraine.html",
+      "description": "President Donald Trump said that in a conversation with Russian leader Vladimir Putin they finalized details of a 3,404-person prisoner exchange with Ukraine.",
+      "pubDate": "Fri, 11 Dec 2026 18:05:32 GMT",
+      "source": "CNBC 國際",
+      "category": "cnbc-world",
+      "lang": "en"
+    },
+    {
+      "title": "Lisa Cook lawyer questions DOJ's role in Trump committee's hearing",
+      "link": "https://www.cnbc.com/2026/12/11/lisa-cook-trump-hearing-doj-hassett.html",
+      "description": "National Economic Council Director Kevin Hassett, a member of President Donald Trump's committee investigating Cook, said the process is transparent and fair.",
+      "pubDate": "Fri, 11 Dec 2026 17:46:22 GMT",
+      "source": "CNBC 國際",
+      "category": "cnbc-world",
+      "lang": "en"
+    },
+    {
+      "title": "The CoreWeave panic is overdone. Here's why",
+      "link": "https://www.cnbc.com/2026/12/11/the-coreweave-panic-is-overdone-heres-why.html",
+      "description": "Mike Khouw thinks fear in the neocloud space is overstated",
+      "pubDate": "Fri, 11 Dec 2026 17:21:08 GMT",
+      "source": "CNBC 國際",
+      "category": "cnbc-world",
+      "lang": "en"
+    },
+    {
+      "title": "Anthropic co-founder Tom Brown to donate shares to nearly 20 million children via Trump Accounts",
+      "link": "https://www.cnbc.com/2026/12/11/anthropic-trump-accounts.html",
+      "description": "Anthropic co-founder Tom Brown will donate shares to nearly 20 million children via Trump Accounts. Here's what families need to know.",
+      "pubDate": "Fri, 11 Dec 2026 17:05:55 GMT",
+      "source": "CNBC 國際",
+      "category": "cnbc-world",
+      "lang": "en"
+    },
+    {
+      "title": "加迪·艾森科特：成功取代內塔尼亞胡的以色列新總理",
+      "link": "https://www.bbc.com/zhongwen/articles/cq1k9y90we1ro/trad?at_medium=RSS&at_campaign=rss",
+      "description": "曾經的軍隊指揮官，加迪·艾森科特（Gadi Eisenkot）終結了本雅明·內塔尼亞胡（Benjamin Netanyahu）的長期執政，實現以色列久違的政治輪替。",
+      "pubDate": "Fri, 11 Dec 2026 15:35:19 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
+      "link": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
+      "description": "The warning from Microsoft's co-founder comes as more leaders in the tech industry propose AI regulation.",
+      "pubDate": "Fri, 11 Dec 2026 15:29:07 GMT",
+      "source": "CNBC 國際",
+      "category": "cnbc-world",
+      "lang": "en"
+    },
+    {
+      "title": "Who is Gadi Eisenkot, Israel’s new prime minister?",
+      "link": "https://www.cnbc.com/2026/12/11/gadi-eisenkot-israel-prime-minister.html",
+      "description": "Former military chief Gadi Eisenkot is Israel’s new prime minister, replacing Benjamin Netanyahu after a narrow Knesset vote.",
+      "pubDate": "Fri, 11 Dec 2026 14:28:19 GMT",
+      "source": "CNBC 國際",
+      "category": "cnbc-world",
+      "lang": "en"
+    },
+    {
+      "title": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
+      "link": "https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html",
+      "description": "Newly obtained correspondence shows the White House refusing to provide Fed Governor Lisa Cook with relevant evidence ahead of her Monday hearing.",
+      "pubDate": "Fri, 11 Dec 2026 14:14:56 GMT",
+      "source": "CNBC 國際",
+      "category": "cnbc-world",
+      "lang": "en"
+    },
+    {
+      "title": "特朗普稱曾就梁傑財案致電習近平 市長曼達尼就回應遲緩致歉",
+      "link": "https://www.bbc.com/zhongwen/articles/cmz7458q9z0qo/trad?at_medium=RSS&at_campaign=rss",
+      "description": "據與會人士表示，紐約市長曼達尼承認自己對中國籍廚師梁傑財遭毆打致死一案的回應過慢。",
+      "pubDate": "Fri, 11 Dec 2026 13:53:26 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "紐約地鐵有多少罪案？",
+      "link": "https://www.bbc.com/zhongwen/articles/cmdx1dggpe92o/trad?at_medium=RSS&at_campaign=rss",
+      "description": "中國移民梁傑財在紐約地鐵遇襲身亡，讓外界再次關注當地公共交通系統的治安問題。資料顯示，當地公共交通系統內的謀殺案同比增加了一倍多，今年截止目前共有10宗。",
+      "pubDate": "Fri, 11 Dec 2026 13:49:05 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "哈里、梅根、馬克龍全遭殃 道德黑客曝光護照資料外洩事件",
+      "link": "https://www.bbc.com/zhongwen/articles/c5gm3d0gx9kko/trad?at_medium=RSS&at_campaign=rss",
+      "description": "這名處於此次資料外洩事件核心的安全研究員表示，他揭露了六個國家出入境與移民管理系統中的漏洞，這些漏洞讓他能夠存取數百萬本護照和簽證資料。",
+      "pubDate": "Fri, 11 Dec 2026 13:34:06 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "U.S. House advances resolution to halt Iran war as government shutdown looms",
+      "link": "https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html",
+      "description": "The White House has opposed the resolution, claiming \"immediate, material risks to U.S. forces and missions.\"",
+      "pubDate": "Fri, 11 Dec 2026 13:20:05 GMT",
+      "source": "CNBC 國際",
+      "category": "cnbc-world",
+      "lang": "en"
+    },
+    {
+      "title": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
+      "link": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
+      "description": "Nscale paused construction at its flagship West Virginia AI campus as it seeks financing.",
+      "pubDate": "Fri, 11 Dec 2026 12:42:27 GMT",
+      "source": "CNBC 國際",
+      "category": "cnbc-world",
+      "lang": "en"
+    },
+    {
+      "title": "Default risk: Private credit's $107 billion refinancing test looms as interest rates climb",
+      "link": "https://www.cnbc.com/2026/12/11/private-credit-refinancing-2027.html",
+      "description": "About $107 billion in middle-market private credit loans comes due in 2027, nearly four times the 2026 total, as weaker borrowers face tougher lending terms.",
+      "pubDate": "Fri, 11 Dec 2026 12:03:29 GMT",
+      "source": "CNBC 國際",
+      "category": "cnbc-world",
+      "lang": "en"
+    },
+    {
+      "title": "Last-mile delivery companies gain ground as retailers diversify carriers",
+      "link": "https://www.cnbc.com/2026/12/11/why-retailers-are-turning-to-more-last-mile-delivery-companies.html",
+      "description": "The number of last-mile delivery companies has grown as more players have entered the market in a race to get packages to doorsteps as fast as possible.",
+      "pubDate": "Fri, 11 Dec 2026 12:00:01 GMT",
+      "source": "CNBC 國際",
+      "category": "cnbc-world",
+      "lang": "en"
+    },
+    {
+      "title": "中央經濟工作會議定調2027：就業躍升為最大關切",
+      "link": "https://www.bbc.com/zhongwen/articles/ckdd1lq9953ro/trad?at_medium=RSS&at_campaign=rss",
+      "description": "亞洲協會在發給BBC中文的分析中預計，2027年中國增長目標將定在4.5%左右；北京將維持大體支持性的財政和貨幣立場，但財政赤字不會大幅擴張。",
+      "pubDate": "Fri, 11 Dec 2026 11:19:33 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "Muse登陸台灣香港：AI代理能做什麼？風險怎麼防？",
+      "link": "https://www.bbc.com/zhongwen/articles/cq702yd3896yo/trad?at_medium=RSS&at_campaign=rss",
+      "description": "人工智能代理能協助用戶「辦事」，但科技專家警告，免費的應用背後有代價，大量個資或會被科技公司利用。「你覺得Meta和Muse會做慈善嗎？大家要醒一醒，不要只顧著使用，你使用會貢獻很多資料。」",
+      "pubDate": "Fri, 11 Dec 2026 10:07:58 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "「在街上不要說中文」：東京推人落軌案後，在日華人夾在悲傷與敵意之間",
+      "link": "https://www.bbc.com/zhongwen/articles/cvy0e62kd857o/trad?at_medium=RSS&at_campaign=rss",
+      "description": "案發後，前往悼念的人群中有中國留學生和在日華人，但他們也成為網絡謾罵的目標，有人甚至不敢在外說中文。",
+      "pubDate": "Fri, 11 Dec 2026 09:01:26 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "奧斯威辛倖存者吉內特·科林卡逝世   終年101歲",
+      "link": "https://www.bbc.com/zhongwen/articles/c51k9yyzg7yjo/trad?at_medium=RSS&at_campaign=rss",
+      "description": "她將人生後半段投入向年輕一代講述大屠殺歷史。",
+      "pubDate": "Fri, 11 Dec 2026 07:32:21 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "Indian investors pull out from domestic stock market as foreign capital makes record comeback",
+      "link": "https://www.cnbc.com/2026/12/11/india-nifty-50-foreign-capital-ai.html",
+      "description": "Local investors play a significant role in Indian equity markets, together owning more than 43% of the free float market cap of companies listed on India's major exchange.",
+      "pubDate": "Fri, 11 Dec 2026 07:02:01 GMT",
+      "source": "CNBC 國際",
+      "category": "cnbc-world",
+      "lang": "en"
+    },
+    {
+      "title": "艾森科特成為以色列新總理 將如何改變這個國家？",
+      "link": "https://www.bbc.com/zhongwen/articles/cwp83ldeym1xo/trad?at_medium=RSS&at_campaign=rss",
+      "description": "這位前軍方首長率領以色列史上最多元化的執政聯盟，將內塔尼亞胡趕下台。",
+      "pubDate": "Fri, 11 Dec 2026 06:50:50 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "Quantumania: How quantum computers work and why they could threaten digital security",
+      "link": "https://www.cnbc.com/2026/12/11/quantum-computing-digital-security-threat.html",
+      "description": "Here's how quantum computers could break some of today's encryption and why AI discoveries are prompting companies to upgrade their digital defenses.",
+      "pubDate": "Fri, 11 Dec 2026 06:02:14 GMT",
+      "source": "CNBC 國際",
+      "category": "cnbc-world",
+      "lang": "en"
+    },
+    {
+      "title": "Forward-deployed engineers: The six-figure AI job companies can’t fill",
+      "link": "https://www.cnbc.com/2026/12/11/forward-deployed-engineer-ai-jobs.html",
+      "description": "Forward-deployed engineers help companies deploy AI. U.K. demand is outstripping supply and average pay comes in above £100,000, or $130,500.",
+      "pubDate": "Fri, 11 Dec 2026 06:00:01 GMT",
+      "source": "CNBC 國際",
+      "category": "cnbc-world",
+      "lang": "en"
+    },
+    {
+      "title": "你常吃的解酒食品可能讓宿醉更糟糕 不妨試試這四種替代品",
+      "link": "https://www.bbc.com/zhongwen/articles/c5evrl2wlmm8o/trad?at_medium=RSS&at_campaign=rss",
+      "description": "國際科學家團體「酒精宿醉研究小組」成員安德魯·斯科利博士就一夜豪飲後的早晨應該吃甚麼提供建議。",
+      "pubDate": "Fri, 11 Dec 2026 00:12:07 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "從所羅門群島條約到針對港人間諜案 當前中澳關係的六大看點",
+      "link": "https://www.bbc.com/zhongwen/articles/cm8682p0xw7vo/trad?at_medium=RSS&at_campaign=rss",
+      "description": "所羅門群島與澳洲簽署歷史性條約，排除外國軍事基地並將澳洲定為首選安全夥伴，專家認為此舉限制北京安全存在，但中國經濟影響力仍在。",
+      "pubDate": "Fri, 11 Dec 2026 00:11:56 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
+      "link": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+      "description": "Lawmakers on the House Intelligence Committee said they didn't like what they hard from Nvidia's Jensen Huang in his closed-door testimony.",
+      "pubDate": "Thu, 10 Dec 2026 22:53:34 GMT",
+      "source": "CNBC 國際",
+      "category": "cnbc-world",
+      "lang": "en"
+    },
+    {
+      "title": "花23萬元能買個「鐵飯碗」？BBC調查中國的招聘陷阱",
+      "link": "https://www.bbc.com/zhongwen/articles/cw808928xgxjo/trad?at_medium=RSS&at_campaign=rss",
+      "description": "BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。",
+      "pubDate": "Thu, 10 Dec 2026 15:09:21 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "中國「鐵飯碗」背後：BBC調查央國企招聘陷阱的幕後操盤人",
+      "link": "https://www.bbc.com/zhongwen/articles/c6pw4ezx82wwo/trad?at_medium=RSS&at_campaign=rss",
+      "description": "在中國，高等教育一直被視為通往穩定生活、「上岸」的敲門磚。然而，2026年高校畢業生人數創下歷史新高，加上經濟增長放緩，城鎮青年失業率升至近19%。BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的畢業生，並調查央國企招聘陷阱的幕後操盤人。",
+      "pubDate": "Thu, 10 Dec 2026 15:02:01 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "I’m an overscheduled parent. Here's how I vibe coded the family app I never knew I needed",
+      "link": "https://www.cnbc.com/make-it/2026/12/10/vibe-coding-family-scheduling-app.html",
+      "description": "I created a family organizer with calendars, reminders, voice notes and security checks. It's been a game changer, unexpectedly.",
+      "pubDate": "Thu, 10 Dec 2026 12:00:01 GMT",
+      "source": "CNBC 國際",
+      "category": "cnbc-world",
+      "lang": "en"
+    },
+    {
+      "title": "「洗過頭」了嗎？來揭開洗澡迷思真相",
+      "link": "https://www.bbc.com/zhongwen/articles/c8r4g7642v1no/trad?at_medium=RSS&at_campaign=rss",
+      "description": "在 #ShowerTok 話題標籤下，網紅們正把原本平凡的淋浴變成繁複的美容儀式。但這些額外步驟和產品，真的對我們的皮膚有益嗎？",
+      "pubDate": "Thu, 10 Dec 2026 10:09:52 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "梁傑財遇害 為何引發中國網絡討伐谷愛凌等亞裔名人？",
+      "link": "https://www.bbc.com/zhongwen/articles/cx62p1z336rjo/trad?at_medium=RSS&at_campaign=rss",
+      "description": "梁傑財遇害後，中國網民要求亞裔名人表態，谷愛凌、歐陽萬成等人陷入輿論風暴。事件亦引發外界對名人發聲責任、身分認同與群體代表性的討論。",
+      "pubDate": "Thu, 10 Dec 2026 09:57:25 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "「人類動物園」：種族歧視如何被包裝成娛樂與教育",
+      "link": "https://www.bbc.com/zhongwen/articles/c6kg74r21pxpo/trad?at_medium=RSS&at_campaign=rss",
+      "description": "19世紀至20世紀初，歐美盛行舉辦「人類動物園」（human zoos），公開「展覽」來自殖民地的族群。近期，法國將六名曾在巴黎遭展示的非洲原住民遺骸歸還故土，再次引發外界反思。",
+      "pubDate": "Thu, 10 Dec 2026 09:52:43 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "美聯儲升息，特朗普要求降息：這意味著什麼？",
+      "link": "https://www.bbc.com/zhongwen/articles/cwz0kj427yvzo/trad?at_medium=RSS&at_campaign=rss",
+      "description": "美國聯邦儲備局的利率決策影響廣泛，從房屋貸款到汽車貸款都會受到影響。",
+      "pubDate": "Thu, 10 Dec 2026 05:28:33 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "專訪前中國官媒主播成蕾：「我在國安牢獄的1154天」",
+      "link": "https://www.bbc.com/zhongwen/articles/cm4gn4p41d58o/trad?at_medium=RSS&at_campaign=rss",
+      "description": "澳籍華裔記者成蕾一度相信能在中國官媒體制內發揮影響力，卻在2020年因涉嫌「為境外非法提供國家秘密罪」遭北京當局關押逾三年。獲釋返回澳洲後，她出版回憶錄《如果牆能說話：她在國安牢獄的1154天》，並在到訪台北期間接受BBC中文專訪，回憶這段改變她一生的經歷。",
+      "pubDate": "Wed, 09 Dec 2026 11:44:27 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "中國移民廚師梁傑財遇襲身亡案 表弟親述：「他的生活正開始變好」",
+      "link": "https://www.bbc.com/zhongwen/articles/ckgj3p0l48xxo/trad?at_medium=RSS&at_campaign=rss",
+      "description": "梁傑財表弟受訪時表示，梁傑財一直努力工作、償還債務，「他的生活正開始變好，卻被奪走了生命」。",
+      "pubDate": "Wed, 09 Dec 2026 09:53:21 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "陳吉寧落馬後，為何派副總理張國清赴上海「救火」？",
+      "link": "https://www.bbc.com/zhongwen/articles/cx30g211574zo/trad?at_medium=RSS&at_campaign=rss",
+      "description": "專家判斷，這次任命等於為張國清蓋上了乾淨的「政治印章」：除非他將在「二十一大」進入政治局常委會，否則不會有這樣的安排。他的下一站，可能是常務副總理。",
+      "pubDate": "Wed, 09 Dec 2026 08:03:08 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "為何兩名被控謀殺梁傑財的紐約青少年，命運可能截然不同？",
+      "link": "https://www.bbc.com/zhongwen/articles/cm868d77yldlo/trad?at_medium=RSS&at_campaign=rss",
+      "description": "被控猛踩死者頸部的男童，可能會比與他同案被告提早許多重獲自由。",
+      "pubDate": "Wed, 09 Dec 2026 04:25:15 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "美國 NASA 新太空望遠鏡首批圖像曝光",
+      "link": "https://www.bbc.com/zhongwen/articles/cwp80p18g210o/trad?at_medium=RSS&at_campaign=rss",
+      "description": "來看NASA超強大的南希·格雷斯·羅曼太空望遠鏡拍攝的首批宇宙影像。",
+      "pubDate": "Wed, 09 Dec 2026 00:20:18 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "AI告訴BBC如何製造並引爆炸彈",
+      "link": "https://www.bbc.com/zhongwen/articles/c5rmgpnrd11jo/trad?at_medium=RSS&at_campaign=rss",
+      "description": "BBC 的一項調查發現，利用人工智慧（AI）可以取得製作及引爆管狀炸彈的詳細步驟說明。",
+      "pubDate": "Wed, 09 Dec 2026 00:20:13 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "紐約中國移民廚師梁傑財遇害案，目前已知的細節",
+      "link": "https://www.bbc.com/zhongwen/articles/cmwy8xzq5vwdo/trad?at_medium=RSS&at_campaign=rss",
+      "description": "梁傑財下班乘搭地鐵回家途中遭三名青少年襲擊，當中包括一名12歲男童。他們分別被控謀殺、企圖謀殺及襲擊等罪名。",
+      "pubDate": "Tue, 08 Dec 2026 19:14:29 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "朝鮮統治家族不為人知的秘密",
+      "link": "https://www.bbc.com/zhongwen/articles/cm5y19lv475ko/trad?at_medium=RSS&at_campaign=rss",
+      "description": "韓國情報部門相信，朝鮮領導人金正恩已選定13歲女兒金主愛作為接班人。但金氏家族數十年來經歷過謀殺、背叛和權力鬥爭。有朝鮮專家認為，除了金主愛，還有其他人可能成為下一任領導人的人選。",
+      "pubDate": "Tue, 08 Dec 2026 06:58:32 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "「洋流」掀「造神」爭議：台灣選民和學者怎麼看？",
+      "link": "https://www.bbc.com/zhongwen/articles/c98r747662jgo/trad?at_medium=RSS&at_campaign=rss",
+      "description": "沈伯洋落敗，但「洋流」引發的「造神」爭議未止。BBC中文訪問了選民與學者，探討台灣政治為何反覆出現對政治人物的熱烈擁戴與失望，「造神、失望、毀神」三部曲的循環是否正在加速。",
+      "pubDate": "Tue, 08 Dec 2026 06:22:00 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "紐約華裔廚師遇襲身亡 民眾上街：「我們都是梁傑財」",
+      "link": "https://www.bbc.com/zhongwen/articles/cqp8648kg4p2o/trad?at_medium=RSS&at_campaign=rss",
+      "description": "美國紐約一名42歲華裔廚師梁傑財在地鐵遭多名青少年毆打後死亡，引發當地社區關注。",
+      "pubDate": "Tue, 08 Dec 2026 05:08:41 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "當中國真人短劇遇冷，觀眾自費赴橫店拍戲：「都喜歡演壞人」",
+      "link": "https://www.bbc.com/zhongwen/articles/cr742vlyq389o/trad?at_medium=RSS&at_campaign=rss",
+      "description": "真人短劇遇冷之際，橫店推出遊客自費拍攝短劇體驗。從《甄嬛傳》到「龍王歸來」，普通人花388元圓主角夢，在鏡頭前宣洩現實生活中無法釋放的情緒。",
+      "pubDate": "Tue, 08 Dec 2026 00:39:44 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "同一貼文、兩種留言：社群平台如何用AI製造兩套現實",
+      "link": "https://www.bbc.com/zhongwen/articles/cwe9kmxy37x0o/trad?at_medium=RSS&at_campaign=rss",
+      "description": "同一則貼文，你看到支持的意見，他看到攻擊的聲音。社群平台用AI把留言「個人化」，讓兩人看見完全不同的現實，目的就是讓你更想留言或停留更久。",
+      "pubDate": "Mon, 07 Dec 2026 07:34:50 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "「星球大戰」：太空競賽若演變成軍備競賽，對人類意味著什麼？",
+      "link": "https://www.bbc.com/zhongwen/articles/cq98xk4y9dpro/trad?at_medium=RSS&at_campaign=rss",
+      "description": "美國、中國、俄羅斯和印度都曾從地面發射導彈，摧毀本國老化或已停用的衛星，完成破壞性動能反衛星試驗。另外九個國家也正在研發類似的「反太空」系統，包括伊朗、朝鮮及韓國。如今，美國聲稱美中兩國均已在太空部署武器，能夠直接從太空發射反衛星導彈。",
+      "pubDate": "Mon, 07 Dec 2026 01:43:48 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "黃仁勳遭參議院嚴厲質詢　美國科技巨頭的考驗或才剛開始",
+      "link": "https://www.bbc.com/zhongwen/articles/cqr7g3dxy3kyo/trad?at_medium=RSS&at_campaign=rss",
+      "description": "從靠攏特朗普到面對民主黨即將掌控國會的政治新局，美國科技巨頭正重新審視自身策略，準備應對可能接踵而來的國會質詢與調查。",
+      "pubDate": "Mon, 07 Dec 2026 00:24:29 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "調查：越來越多非洲年輕人欲赴中國留學就業",
+      "link": "https://www.bbc.com/zhongwen/articles/cmy86yzz68jyo/trad?at_medium=RSS&at_campaign=rss",
+      "description": "作為加強與非洲關係的一環，北京投入大量資源，推動教育交流和職業培訓，並為非洲學生提供獎學金。然而，中國處理對非洲關係的方式也受到批評。",
+      "pubDate": "Sat, 05 Dec 2026 00:14:03 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "美國國防部稱中國測試新型太空武器，可擊中衛星",
+      "link": "https://www.bbc.com/zhongwen/articles/cw3dg0nl3ym0o/trad?at_medium=RSS&at_campaign=rss",
+      "description": "路透社稍早引述匿名消息人士報導稱，中國測試的是一種動能武器系統（kinetic weapon system），可利用飛彈或其他投射物擊中衛星。",
+      "pubDate": "Thu, 03 Dec 2026 12:28:41 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "中國微短劇熱潮下的監管風暴：「霸總」、穿越等套路遭整治",
+      "link": "https://www.bbc.com/zhongwen/articles/cwm2my7v3j56o/trad?at_medium=RSS&at_campaign=rss",
+      "description": "中國當局表示，已下架約50萬部被認定為粗俗、內容重複或情節套路化的微短劇。",
+      "pubDate": "Thu, 03 Dec 2026 09:17:24 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "朝鮮烤肉店熱潮：戰爭與網絡犯罪帶來大量資金推波助瀾",
+      "link": "https://www.bbc.com/zhongwen/articles/c8vg24d63zw4o/trad?at_medium=RSS&at_campaign=rss",
+      "description": "朝鮮（北韓）新開了許多高檔烤肉餐廳，顯示中產階級崛起與經濟改善。但資金主要來自支援俄烏戰爭及網路犯罪所得，但全國仍有逾四成人口營養不良。",
+      "pubDate": "Tue, 01 Dec 2026 00:07:55 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "失去伊朗石油供應，中國小型煉油廠如何應對？",
+      "link": "https://www.bbc.com/zhongwen/articles/c3qj5y7lwrn9o/trad?at_medium=RSS&at_campaign=rss",
+      "description": "美國對伊朗實施海上封鎖，迫使長期依賴廉價伊朗石油的中國獨立煉油廠轉向伊拉克等產油國，面臨成本上升和經營虧損的壓力。即使封鎖解除，伊朗能否重新贏得這些中國買家，仍取決於油價及美國的制裁政策。",
+      "pubDate": "Fri, 27 Nov 2026 03:35:06 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "香港宏福苑大火一週年：災後餘生，家在何方？",
+      "link": "https://www.bbc.com/zhongwen/articles/cqvg261dkxp7o/trad?at_medium=RSS&at_campaign=rss",
+      "description": "這場香港數十年以最致命災難奪去168條性命，1984戶失去家園。一年來，災民一邊重建新生活，一邊等待調查報告、申請法律援助，一邊向年幼孩子解釋死亡，一切遠遠未及完結。BBC中文紀錄多位難屬如何走過災後一年。",
+      "pubDate": "Tue, 24 Nov 2026 23:49:34 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "中美能源大戰如何影響你的帳單？",
+      "link": "https://www.bbc.com/zhongwen/articles/cmvg2er51z1wo/trad?at_medium=RSS&at_campaign=rss",
+      "description": "中美之間的博弈可能會對能源成本產生重大影響，但誰會最終獲勝？",
+      "pubDate": "Thu, 12 Nov 2026 01:45:18 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    }
+  ]
+}
