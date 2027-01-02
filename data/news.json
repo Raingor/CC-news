@@ -1,0 +1,629 @@
+{
+  "lastUpdated": "2027-01-02T04:11:34.418Z",
+  "totalArticles": 68,
+  "sources": [
+    "Guardian 國際",
+    "CNBC 國際",
+    "BBC 中文"
+  ],
+  "errors": [
+    {
+      "source": "Guardian 國際",
+      "error": "HTTP 403"
+    }
+  ],
+  "articles": [
+    {
+      "title": "特朗普重燃伊朗戰火，與國會的政治較量一觸即發",
+      "link": "https://www.bbc.com/zhongwen/articles/c6eqqg1xl7nwo/trad?at_medium=RSS&at_campaign=rss",
+      "description": "BBC駐北美記者安東尼·澤克爾分析指出，就在民主黨接掌美國國會前幾天，特朗普對古巴和伊朗發動了大規模軍事行動。",
+      "pubDate": "Sat, 02 Jan 2027 04:07:20 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "美國以色列大規模攻擊伊朗　哈梅內伊下落未明特朗普稱或已身亡",
+      "link": "https://www.bbc.com/zhongwen/articles/crz99y1j12y5o/trad?at_medium=RSS&at_campaign=rss",
+      "description": "美國和以色列對伊朗發動新一輪大規模軍事攻擊，特朗普稱軍事行動遠未結束。伊朗已展開反擊，多個中東國家受到波及。",
+      "pubDate": "Sat, 02 Jan 2027 03:35:07 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "Trump says the U.S. has launched airstrikes against Iran",
+      "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+      "description": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
+      "pubDate": "Sat, 02 Jan 2027 01:47:44 GMT",
+      "source": "CNBC 國際",
+      "category": "cnbc-world",
+      "lang": "en"
+    },
+    {
+      "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+      "link": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
+      "description": "President Donald Trump is expected to meet with his national security team Friday to discuss Iran, a U.S. official told Axios.",
+      "pubDate": "Fri, 01 Jan 2027 21:01:48 GMT",
+      "source": "CNBC 國際",
+      "category": "cnbc-world",
+      "lang": "en"
+    },
+    {
+      "title": "賴清德稱「和平不能只靠一紙協定」 元旦演說能看到些什麼",
+      "link": "https://www.bbc.com/zhongwen/articles/c6d77g3qdypxo/trad?at_medium=RSS&at_campaign=rss",
+      "description": "賴清德元旦新年談話在國際社會高度關注台海情勢、中國人民解放軍建軍百年，以及香港移交30週年的背景下登場。",
+      "pubDate": "Fri, 01 Jan 2027 13:44:55 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "英國18歲或以下終身禁煙令元旦日實施",
+      "link": "https://www.bbc.com/zhongwen/articles/crz99yw1n3weo/trad?at_medium=RSS&at_campaign=rss",
+      "description": "從2027年元旦日起，英國任何年滿18歲的人士，今後都無法合法購買香煙或煙草，政府旨在以此培育無煙一代。",
+      "pubDate": "Fri, 01 Jan 2027 09:25:56 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "歡迎2027！全球各地用煙火與希望迎接新年",
+      "link": "https://www.bbc.com/zhongwen/articles/c6lyyglkr95mo/trad?at_medium=RSS&at_campaign=rss",
+      "description": "隨著紐西蘭奧克蘭天空塔的煙火綻放，全球各地接力迎接2027年的到來。BBC中文整理了數個全球城市的跨年畫面，看看世界各地的人民是如何告別2026，迎接新的一年。",
+      "pubDate": "Fri, 01 Jan 2027 08:32:28 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "廣州法院宣告恆大地產破產",
+      "link": "https://www.bbc.com/zhongwen/articles/ck5yy4y22745o/trad?at_medium=RSS&at_campaign=rss",
+      "description": "去年8月，集團創始人許家印被深圳法院判處無期徒刑。是次再有旗下地產子公司被宣告破產，亦象徵該房地產巨頭帝國走向瓦解。",
+      "pubDate": "Fri, 01 Jan 2027 06:25:28 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "美國為何禁止銷售中國汽車？",
+      "link": "https://www.bbc.com/zhongwen/articles/cv622jp56npzo/trad?at_medium=RSS&at_campaign=rss",
+      "description": "美國禁止中國汽車在美銷售至2042年，稱保護本土產業免於「滅絕級」威脅。北京批評保護主義，此舉或加劇美中關係緊張？",
+      "pubDate": "Fri, 01 Jan 2027 06:00:16 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "演員興訴稱《GTA 6》角色與自己相似",
+      "link": "https://www.bbc.com/zhongwen/articles/c60rr5rgkqr2o/trad?at_medium=RSS&at_campaign=rss",
+      "description": "一名演員起訴《俠盜獵車手6》（GTA 6）的製作方，稱該遊戲其中一個角色的形像與自己高度相似。",
+      "pubDate": "Fri, 01 Jan 2027 05:14:28 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
+      "link": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
+      "description": "The strongest El Niño since 1950 could raise shipping costs and food prices in 2027 as weather disrupts crop production and complicates freight routes.",
+      "pubDate": "Fri, 01 Jan 2027 05:01:01 GMT",
+      "source": "CNBC 國際",
+      "category": "cnbc-world",
+      "lang": "en"
+    },
+    {
+      "title": "從 Gucci 到 Lululemon：老闆失言如何損害企業生意？",
+      "link": "https://www.bbc.com/zhongwen/articles/cw8ddgv6dv07o/trad?at_medium=RSS&at_campaign=rss",
+      "description": "公司領導人若發表不合言論可能會引發反彈，而要平息這些反彈則需耗費時日。",
+      "pubDate": "Fri, 01 Jan 2027 04:18:17 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "印控克什米爾雪崩造成嚴重傷亡",
+      "link": "https://www.bbc.com/zhongwen/articles/cmqll6np17zgo/trad?at_medium=RSS&at_campaign=rss",
+      "description": "一名部長表示，由於天氣條件極端惡劣，遺體搜索工作「面臨困難」。",
+      "pubDate": "Fri, 01 Jan 2027 02:36:29 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "中風重生的蘇珊大媽：「我想演唱007電影主題曲」",
+      "link": "https://www.bbc.com/zhongwen/articles/ckg55qvd9062o/trad?at_medium=RSS&at_campaign=rss",
+      "description": "這位蘇格蘭歌手中風後奇蹟般康復，令她重獲新生，並對抱有遠大的抱負。",
+      "pubDate": "Fri, 01 Jan 2027 01:33:20 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "飲食與情緒的科學：吃對東西真的能讓我們更開心嗎？",
+      "link": "https://www.bbc.com/zhongwen/articles/c9gkkg3n2z54o/trad?at_medium=RSS&at_campaign=rss",
+      "description": "我們的大腦和腸道之間有著深刻的連結——那麼，正確的食物能否促進我們的心理健康呢？",
+      "pubDate": "Fri, 01 Jan 2027 01:33:18 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "Trump hikes Canada auto tariffs to 35%",
+      "link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+      "description": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
+      "pubDate": "Thu, 31 Dec 2026 23:22:08 GMT",
+      "source": "CNBC 國際",
+      "category": "cnbc-world",
+      "lang": "en"
+    },
+    {
+      "title": "Trump taps EPA boss Lee Zeldin for acting UN ambassador",
+      "link": "https://www.cnbc.com/2026/12/31/trump-lee-zeldin-un-ambassador.html",
+      "description": "Zeldin, a former New York congressman who served on the House Foreign Affairs Committee, has served as EPA administrator since January 2025.",
+      "pubDate": "Thu, 31 Dec 2026 22:58:21 GMT",
+      "source": "CNBC 國際",
+      "category": "cnbc-world",
+      "lang": "en"
+    },
+    {
+      "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+      "link": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+      "description": "The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize current infrastructure.",
+      "pubDate": "Thu, 31 Dec 2026 21:18:13 GMT",
+      "source": "CNBC 國際",
+      "category": "cnbc-world",
+      "lang": "en"
+    },
+    {
+      "title": "10-year Treasury yield jumps to 5.2% to end 2026 as oil rallies on Iran report",
+      "link": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
+      "description": "The key benchmark for U.S. loans ended the year above 5% for the first time since 2001 as investors weigh inflation, rate hikes and political risk.",
+      "pubDate": "Thu, 31 Dec 2026 21:09:58 GMT",
+      "source": "CNBC 國際",
+      "category": "cnbc-world",
+      "lang": "en"
+    },
+    {
+      "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+      "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+      "description": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
+      "pubDate": "Thu, 31 Dec 2026 20:07:56 GMT",
+      "source": "CNBC 國際",
+      "category": "cnbc-world",
+      "lang": "en"
+    },
+    {
+      "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+      "link": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
+      "description": "The Saudi-led coalition fighting the Houthis has discovered and removed 26 naval mines so far, said a spokesman for the coalition in a statement.",
+      "pubDate": "Thu, 31 Dec 2026 17:45:33 GMT",
+      "source": "CNBC 國際",
+      "category": "cnbc-world",
+      "lang": "en"
+    },
+    {
+      "title": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
+      "link": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html",
+      "description": "Following a warning from the NSA on the need for companies to upgrade their security systems, NEC Director said risks of come down of late.",
+      "pubDate": "Thu, 31 Dec 2026 17:37:44 GMT",
+      "source": "CNBC 國際",
+      "category": "cnbc-world",
+      "lang": "en"
+    },
+    {
+      "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+      "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+      "description": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon.",
+      "pubDate": "Thu, 31 Dec 2026 17:03:21 GMT",
+      "source": "CNBC 國際",
+      "category": "cnbc-world",
+      "lang": "en"
+    },
+    {
+      "title": "Energy investing outlook for 2027: Four themes to watch",
+      "link": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html",
+      "description": "Can solar, wind, nuclear and battery storage stocks draw buyers back in 2027? A stock screen shows how far selected shares sit below analysts’ median price targets.",
+      "pubDate": "Thu, 31 Dec 2026 17:02:05 GMT",
+      "source": "CNBC 國際",
+      "category": "cnbc-world",
+      "lang": "en"
+    },
+    {
+      "title": "習近平新年賀詞冀台胞參與「和平發展」學者：論述轉趨「懷柔」",
+      "link": "https://www.bbc.com/zhongwen/articles/c63rr81q0qqqo/trad?at_medium=RSS&at_campaign=rss",
+      "description": "中國國家主席習近平於12月31日發表2027年新年賀詞，談過去一年中國在國際外交上的「積極作用」；對台論述不再稱「統一大勢不可阻擋」，而是希望台灣同胞一同參與「和平發展大業」。",
+      "pubDate": "Thu, 31 Dec 2026 15:58:46 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "Bombshell court ruling takes down one of crypto’s hottest trades",
+      "link": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
+      "description": "A New York federal judge stayed approvals for single-stock perpetual futures at Kalshi, Coinbase Derivatives and Bitnomial while a legal challenge proceeds.",
+      "pubDate": "Thu, 31 Dec 2026 12:27:24 GMT",
+      "source": "CNBC 國際",
+      "category": "cnbc-world",
+      "lang": "en"
+    },
+    {
+      "title": "俄烏戰爭形勢在2026年有多出乎預料，未來又將如何發展？",
+      "link": "https://www.bbc.com/zhongwen/articles/cq8eep1234jzo/trad?at_medium=RSS&at_campaign=rss",
+      "description": "儘管俄羅斯在烏克蘭各地的推進速度有所放緩，但隨着這場戰爭即將屆滿五週年，針對經濟和交通基礎設施的襲擊已日益成為戰爭的顯著特徵，對平民造成嚴重影響。",
+      "pubDate": "Thu, 31 Dec 2026 11:45:45 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "Wall Street's last test of 2026",
+      "link": "https://www.cnbc.com/2026/12/31/fed-reserve-minutes-jobless-claims-copper-tariff.html",
+      "description": "The release of the Federal Reserve's December meeting minutes highlighted the hawkish stance of policymakers.",
+      "pubDate": "Thu, 31 Dec 2026 11:22:00 GMT",
+      "source": "CNBC 國際",
+      "category": "cnbc-world",
+      "lang": "en"
+    },
+    {
+      "title": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
+      "link": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
+      "description": "Pharma stocks enter 2027 with lofty valuations and looming patent cliffs, as cheaper obesity drugs and promising new cancer treatments put growth to the test.",
+      "pubDate": "Thu, 31 Dec 2026 06:00:01 GMT",
+      "source": "CNBC 國際",
+      "category": "cnbc-world",
+      "lang": "en"
+    },
+    {
+      "title": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
+      "link": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html",
+      "description": "Crypto hack losses than tripled to a record $9.1 billion in 2026. Binance accounted for most of the total, though losses also rose beyond the biggest hacks.",
+      "pubDate": "Thu, 31 Dec 2026 03:26:20 GMT",
+      "source": "CNBC 國際",
+      "category": "cnbc-world",
+      "lang": "en"
+    },
+    {
+      "title": "李敖故居清拆前 走進台北書房閱讀他的爭議人生",
+      "link": "https://www.bbc.com/zhongwen/articles/c38xx40y7nwzo/trad?at_medium=RSS&at_campaign=rss",
+      "description": "李敖逝世八年後，他生前位於台北市大安區、收藏大量書籍與史料的書房即將因都市更新走入歷史。兒子李戡近年整理父親留下的藏書、手稿與文件，並首度開放故居參觀，希望讓更多人認識「真實的李敖」。",
+      "pubDate": "Thu, 31 Dec 2026 02:46:05 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "China's factory activity contracts for a third straight month",
+      "link": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
+      "description": "The non-manufacturing PMI came in at 50, compared with 49.7 in November, snapping two straight months of contraction.",
+      "pubDate": "Thu, 31 Dec 2026 02:42:53 GMT",
+      "source": "CNBC 國際",
+      "category": "cnbc-world",
+      "lang": "en"
+    },
+    {
+      "title": "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk",
+      "link": "https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html",
+      "description": "Bain Capital, Blackstone and Japanese financial behemoth MUFG invested in Indian shadow lenders earlier this year to get a slice of the growing demand for gold loans.",
+      "pubDate": "Thu, 31 Dec 2026 00:24:13 GMT",
+      "source": "CNBC 國際",
+      "category": "cnbc-world",
+      "lang": "en"
+    },
+    {
+      "title": "從壯觀日食到倒下的機械人運動員：2026年15張最震撼的影像",
+      "link": "https://www.bbc.com/zhongwen/articles/cjr44279vkgzo/trad?at_medium=RSS&at_campaign=rss",
+      "description": "藝術史學家帶你欣賞今年最引人注目的攝影作品，探索它們如何與昔日經典傑作遙相呼應。",
+      "pubDate": "Thu, 31 Dec 2026 00:23:38 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "2027年，人類距離世界末日有多遠？",
+      "link": "https://www.bbc.com/zhongwen/articles/c62330km3j9eo/trad?at_medium=RSS&at_campaign=rss",
+      "description": "2026年，有關世界末日的預言此起彼落。究竟哪些威脅是真實存在的？",
+      "pubDate": "Thu, 31 Dec 2026 00:23:33 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
+      "link": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
+      "description": "Chinese air taxi company Ehang on Wednesday received an air operator certificate from Sri Lanka, the first outside of China.",
+      "pubDate": "Wed, 30 Dec 2026 23:13:14 GMT",
+      "source": "CNBC 國際",
+      "category": "cnbc-world",
+      "lang": "en"
+    },
+    {
+      "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
+      "link": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
+      "description": "Four months after Meta's landmark agreement with state attorneys general, Snap settled its case with a coalition of 38 AGs.",
+      "pubDate": "Wed, 30 Dec 2026 22:21:39 GMT",
+      "source": "CNBC 國際",
+      "category": "cnbc-world",
+      "lang": "en"
+    },
+    {
+      "title": "Prediction market traders are split on rate outlook for 2027",
+      "link": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
+      "description": "Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year.",
+      "pubDate": "Wed, 30 Dec 2026 19:47:49 GMT",
+      "source": "CNBC 國際",
+      "category": "cnbc-world",
+      "lang": "en"
+    },
+    {
+      "title": "Google says the Gemini hack was material. It hasn’t said why",
+      "link": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+      "description": "In disclosing a hack related to its Gemini models, Alphabet chose to go the SEC route.",
+      "pubDate": "Wed, 30 Dec 2026 18:24:15 GMT",
+      "source": "CNBC 國際",
+      "category": "cnbc-world",
+      "lang": "en"
+    },
+    {
+      "title": "Restaurant bankruptcies hit record high in 2026",
+      "link": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
+      "description": "Restaurant bankruptcies hit a high in 2026, with at least 790 filings, according to BankruptcyData.",
+      "pubDate": "Wed, 30 Dec 2026 17:39:28 GMT",
+      "source": "CNBC 國際",
+      "category": "cnbc-world",
+      "lang": "en"
+    },
+    {
+      "title": "How Trump is wielding Venezuela's oil to push for regime change in Cuba",
+      "link": "https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html",
+      "description": "Havana's crude imports this year have cratered with the exception of some Russian supplies entering the island nation in March, according to the Kpler data.",
+      "pubDate": "Wed, 30 Dec 2026 16:35:48 GMT",
+      "source": "CNBC 國際",
+      "category": "cnbc-world",
+      "lang": "en"
+    },
+    {
+      "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
+      "link": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+      "description": "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.",
+      "pubDate": "Wed, 30 Dec 2026 10:31:09 GMT",
+      "source": "CNBC 國際",
+      "category": "cnbc-world",
+      "lang": "en"
+    },
+    {
+      "title": "特朗普下令空襲古巴：古巴民眾如何看待美國的軍事行動？",
+      "link": "https://www.bbc.com/zhongwen/articles/cw077z4n8kgvo/trad?at_medium=RSS&at_campaign=rss",
+      "description": "美國週一（28日）對古巴發動空襲，最新衛星影像顯示，首都哈瓦那港內的造船廠受損。",
+      "pubDate": "Wed, 30 Dec 2026 09:42:54 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "譚秦東去世：鴻茅藥酒舊案再引中國網民悼念與反思",
+      "link": "https://www.bbc.com/zhongwen/articles/c6y883zynr5lo/trad?at_medium=RSS&at_campaign=rss",
+      "description": "醫生譚秦東離世引起中國社會廣泛關注，不少人感到婉惜，網民亦湧入曾涉事的鴻茅藥酒的電商平台評論區留言，當年警方跨省抓捕一事再次被重新討論。",
+      "pubDate": "Wed, 30 Dec 2026 09:24:05 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "美國突襲委內瑞拉經驗為何難以沿用到古巴？",
+      "link": "https://www.bbc.com/zhongwen/articles/cqx22g63dpl4o/trad?at_medium=RSS&at_campaign=rss",
+      "description": "美國向古巴開火，引發委內瑞拉似曾相識感。但古巴缺乏合適替代領導人、體制高度凝聚且反對派難以整合等，白宮因此難以複製對委內瑞拉的行動。",
+      "pubDate": "Wed, 30 Dec 2026 08:37:24 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
+      "link": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+      "description": "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027.",
+      "pubDate": "Wed, 30 Dec 2026 07:50:23 GMT",
+      "source": "CNBC 國際",
+      "category": "cnbc-world",
+      "lang": "en"
+    },
+    {
+      "title": "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000",
+      "link": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
+      "description": "Many commentators saw bitcoin hitting new highs in 2026, but that did not materialize due to security concerns and macro factors weighing on the market.",
+      "pubDate": "Wed, 30 Dec 2026 06:44:35 GMT",
+      "source": "CNBC 國際",
+      "category": "cnbc-world",
+      "lang": "en"
+    },
+    {
+      "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+      "link": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+      "description": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
+      "pubDate": "Wed, 30 Dec 2026 04:51:27 GMT",
+      "source": "CNBC 國際",
+      "category": "cnbc-world",
+      "lang": "en"
+    },
+    {
+      "title": "蒙古認定11歲男童為最高藏傳佛教領袖 北京不滿",
+      "link": "https://www.bbc.com/zhongwen/articles/cm7998yzp207o/trad?at_medium=RSS&at_campaign=rss",
+      "description": "達賴喇嘛於2023年公開認定這名男童為博格多格根活佛世系的最新一代轉世靈童。",
+      "pubDate": "Wed, 30 Dec 2026 03:29:58 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "美國轟炸古巴如何影響中國在拉美戰略部署？",
+      "link": "https://www.bbc.com/zhongwen/articles/cv622x0y9g75o/trad?at_medium=RSS&at_campaign=rss",
+      "description": "BBC中文訪問研究中美關係及拉丁美洲事務專家，梳理中古兩國關係連結，分析美國軍事行動背後的戰略考量及其潛在影響。",
+      "pubDate": "Wed, 30 Dec 2026 01:53:25 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "你沒有想太多：與「有毒」家人相處真的會令人老得更快",
+      "link": "https://www.bbc.com/zhongwen/articles/cq999npg0558o/trad?at_medium=RSS&at_campaign=rss",
+      "description": "你生命中每多一個「有毒」的人，生理年齡可能就會增加5.7個月。這是保護自己的方法。",
+      "pubDate": "Wed, 30 Dec 2026 00:24:10 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "上海取締無牌網約車：整治行動下誰得益？誰承擔變革成本？",
+      "link": "https://www.bbc.com/zhongwen/articles/c623385myrrxo/trad?at_medium=RSS&at_campaign=rss",
+      "description": "中國上海公布新修訂的出租車規定，重點清退無證網約車，懲治平台違規派單等行為，觸發社會兩極意見，當中有人關注被清退的網約車司機生計。",
+      "pubDate": "Tue, 29 Dec 2026 14:28:49 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "2026兩岸四地回顧：習特四度會晤、軍方高層整肅、重大國安判刑、九合一選舉",
+      "link": "https://www.bbc.com/zhongwen/articles/cwj33nj21v55o/trad?at_medium=RSS&at_campaign=rss",
+      "description": "2026年有哪些大事與瞬間讓你印象深刻？這一年，中美領導人前所未有地四度會面，中國軍政高層劇烈洗牌；港澳法庭寫下多個關鍵國安案判決；宏福苑大火後的這一年，人們在傷痕中持續尋找公義。與此同時，也有一些令人振奮的時刻。",
+      "pubDate": "Tue, 29 Dec 2026 11:05:52 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "特朗普拒簽晶片管制法案：對北京示好，還是把台灣當籌碼？",
+      "link": "https://www.bbc.com/zhongwen/articles/cwm22y797r2lo/trad?at_medium=RSS&at_campaign=rss",
+      "description": "特朗普（川普）拒絕簽署國會通過的晶片出口管制法案，卻又不願否決，並把台灣晶片說成「中國（台灣！）製造」。台灣是否被當成美中談判的籌碼？",
+      "pubDate": "Tue, 29 Dec 2026 05:47:49 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
+      "link": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
+      "description": "The Iran war disrupted Dubai's crypto industry, but exchange flows recovered within weeks. Oil prices and U.S. sanctions could shape what happens in 2027.",
+      "pubDate": "Tue, 29 Dec 2026 03:44:43 GMT",
+      "source": "CNBC 國際",
+      "category": "cnbc-world",
+      "lang": "en"
+    },
+    {
+      "title": "香港資料外洩事故激增，AI如何改變網絡攻擊？",
+      "link": "https://www.bbc.com/zhongwen/articles/c9zrrlmk304yo/trad?at_medium=RSS&at_campaign=rss",
+      "description": "有專家警告，目前的資料外洩浪潮只屬第一波網絡攻擊，未來或會出現針對金融機構的第二波攻勢。",
+      "pubDate": "Mon, 28 Dec 2026 08:43:50 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "可捏可擠又搶手：軟膠玩具為何成為2026年熱潮？",
+      "link": "https://www.bbc.com/zhongwen/articles/cqzjj31p1ylgo/trad?at_medium=RSS&at_campaign=rss",
+      "description": "「捏捏樂」軟膠玩具成為今年最熱門的玩具潮流之一，熱潮最初由兒童帶起，如今連成年人也紛紛加入。",
+      "pubDate": "Mon, 28 Dec 2026 08:28:49 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "特朗普稱不會簽署晶片出口管制法案「免損中美關係」",
+      "link": "https://www.bbc.com/zhongwen/articles/cvj665w798g7o/trad?at_medium=RSS&at_campaign=rss",
+      "description": "唐納德·特朗普表示，這項法案將損害美國與中國的關係，但他仍會允許法案在沒有他簽署的情況下繼續推進。",
+      "pubDate": "Mon, 28 Dec 2026 02:55:28 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "Z世代、AI 與塔羅牌：透過聊天機器人尋求關係連結的年輕人",
+      "link": "https://www.bbc.com/zhongwen/articles/c6vgg78mx2j4o/trad?at_medium=RSS&at_campaign=rss",
+      "description": "使用人工智能進行塔羅牌占卜，是否已過於偏離這項活動所依循的傳統，甚至構成對傳統的不敬？",
+      "pubDate": "Mon, 28 Dec 2026 00:25:21 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
+      "link": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
+      "description": "BYD is challenging U.K. design rights for the Land Rover Defender, while Chery’s Jaecoo 7, which resembles the Evoque, has topped Britain’s new-car charts.",
+      "pubDate": "Sun, 27 Dec 2026 06:00:01 GMT",
+      "source": "CNBC 國際",
+      "category": "cnbc-world",
+      "lang": "en"
+    },
+    {
+      "title": "從蘇聯到中國，為何看似牢不可破的強權可能比想像中脆弱？",
+      "link": "https://www.bbc.com/zhongwen/articles/cj5yygng5021o/trad?at_medium=RSS&at_campaign=rss",
+      "description": "BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會不會比任何人預想的還要更快到來？",
+      "pubDate": "Sun, 27 Dec 2026 02:05:49 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "從企鵝到昆蟲：認識2026年前不為人知的物種",
+      "link": "https://www.bbc.com/zhongwen/articles/c6x22nzpljyno/trad?at_medium=RSS&at_campaign=rss",
+      "description": "每年，全球各地的科學家都會發現新的物種。這些動物都是新演化出來的生命形式嗎？科學家又是透過什麼程序，來確認這些動物界新成員的身分呢？",
+      "pubDate": "Sat, 26 Dec 2026 05:21:50 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "回顧2026年七大科學發現：從人類探索月球到微觀世界的新突破",
+      "link": "https://www.bbc.com/zhongwen/articles/cw333v6x5nygo/trad?at_medium=RSS&at_campaign=rss",
+      "description": "從微小粒子到遠古沉船，今年的科學探索帶來了不少令人振奮的新發現。",
+      "pubDate": "Thu, 24 Dec 2026 00:20:14 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "中國官員「臥底」當外賣騎手：親身體驗能否揭開平台勞工困境？",
+      "link": "https://www.bbc.com/zhongwen/articles/cq5yy36x4gr0o/trad?at_medium=RSS&at_campaign=rss",
+      "description": "中國多地政府官員換上外賣平台制服，親自接單、送餐，當起「臥底」騎手，試圖了解這個由演算法主導的龐大勞動市場。",
+      "pubDate": "Thu, 24 Dec 2026 00:19:18 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "美國通過「史上最強」AI晶片出口管制法案  對中國意味著甚麼？",
+      "link": "https://www.bbc.com/zhongwen/articles/c5vgg3lnp8m2o/trad?at_medium=RSS&at_campaign=rss",
+      "description": "美國國會通過新一輪晶片出口管制法案，進一步限制中國取得美國先進AI晶片及相關製造設備，並要求美國盟友配合收緊出口限制。北京揚言採取「堅決措施」反制。這可能加劇中美科技角力。",
+      "pubDate": "Wed, 23 Dec 2026 03:34:21 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "從農民工到零零後派對：「殺馬特」為何在中國重新流行？",
+      "link": "https://www.bbc.com/zhongwen/articles/cqkgrrd7lv1po/trad?at_medium=RSS&at_campaign=rss",
+      "description": "一種誕生於20年前、名為「殺馬特」的文化正在重新流行。這是中國南方工廠青年在城市邊緣創造出的流行文化——「殺馬特」取自英文單詞「Smart」的諧音，意為追求時髦、有型。身處不同的時代，今天的年輕人又重新豎起頭髮。通過成為「殺馬特」，他們在表達什麼？",
+      "pubDate": "Sun, 20 Dec 2026 04:02:13 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "G20峰會後美中關係走向何方？學者：不要抱有過多幻想",
+      "link": "https://www.bbc.com/zhongwen/articles/cr4gn1ye1y85o/trad?at_medium=RSS&at_campaign=rss",
+      "description": "美中元首在G20峰會期間展現友好姿態，但並未實現重大突破。分析指出，雙方結構性分歧難解，關係前景仍充滿不確定性。",
+      "pubDate": "Wed, 16 Dec 2026 11:36:10 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    },
+    {
+      "title": "「洋流」掀「造神」爭議：台灣選民和學者怎麼看？",
+      "link": "https://www.bbc.com/zhongwen/articles/c98r747662jgo/trad?at_medium=RSS&at_campaign=rss",
+      "description": "沈伯洋落敗，但「洋流」引發的「造神」爭議未止。BBC中文訪問了選民與學者，探討台灣政治為何反覆出現對政治人物的熱烈擁戴與失望，「造神、失望、毀神」三部曲的循環是否正在加速。",
+      "pubDate": "Tue, 08 Dec 2026 06:22:00 GMT",
+      "source": "BBC 中文",
+      "category": "bbc-chinese",
+      "lang": "zh"
+    }
+  ]
+}
